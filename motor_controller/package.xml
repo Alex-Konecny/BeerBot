@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>motor_controller</name>
+  <version>0.0.0</version>
+  <description>ROS2 package to control motors via Arduino</description>
+  <maintainer email="ubuntu@todo.todo">ubuntu</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- Dependencies for running your node -->
+  <depend>rclpy</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend> <!-- optional if you keep Int32 messages elsewhere -->
+
+  <!-- Test dependencies -->
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
+
